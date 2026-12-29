@@ -328,10 +328,10 @@
             <ul>
               <li>Telemetry pipeline (Sysmon/Winlogbeat → Logstash → Elasticsearch) normalizing
                 45K+ events, with Python and SQL cleaning to extract analysis-ready threat datasets.</li>
-              <li>XGBoost and SVM classifiers with PCA-optimized cross-validation, reaching ~85%
-                accuracy and balanced precision across highly varied malware datasets.</li>
-              <li>Prophet-based forecasting of playbook triggers, turning statistical thresholds
-                into concrete response workflows to cut triage lag during simulated attacks.</li>
+              <li>XGBoost models that sort incidents by type and attack tactic (MITRE ATT&amp;CK) and tell
+                real ones from false alarms, with about 85% accuracy on Microsoft's public incident data.</li>
+              <li>A forecast of how many incidents to expect in the next 24 hours (Prophet and XGBoost),
+                and a response playbook for each type of incident, generated with DeepSeek.</li>
             </ul>
             <div class="src mono"><a href="https://github.com/secslayer/ai-soc">github.com/secslayer/ai-soc</a></div>
           </div>
@@ -355,7 +355,8 @@
               <h3>Ggram</h3>
               <span class="kind mono">Collaborative agentic AI platform</span>
             </div>
-            <p>Agentic platform using graph neural networks to autonomously solve ML routing tasks.</p>
+            <p>Prototype platform for creating, sharing and rating LangChain agents. It suggests which agents could
+              work together by comparing their skills, tags and past work.</p>
             <div class="src mono"><a href="https://github.com/secslayer/Ggram">github.com/secslayer/Ggram</a></div>
           </div>
 
